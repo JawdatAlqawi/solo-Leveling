@@ -1,12 +1,13 @@
 <script setup lang="ts"></script>
 
 <template>
-  <h1>solo</h1>
-  <button>moin</button>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <v-app>
+    <v-main>
+      <v-container>
+        <router-view />
+      </v-container>
+    </v-main>
+  </v-app>
 </template>
 
 <style scoped></style>
