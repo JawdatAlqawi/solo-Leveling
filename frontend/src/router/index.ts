@@ -6,6 +6,11 @@ const routes = [
     name: "Home",
     component: () => import("../views/HomeView.vue"),
   },
+  {
+    path: "/task",
+    name: "Task",
+    component: () => import("../views/TaskView.vue"),
+  },
 ];
 
 const router = createRouter({
